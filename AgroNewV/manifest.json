@@ -1,0 +1,31 @@
+{
+  "name": "AgroNewV",
+  "label": "Agro New V",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.18.0",
+  "author": "",
+  "description": "Space Agro Monitoring — new componentized version (single React root, shared store).",
+  "copyright": "",
+  "license": "",
+  "properties": {
+    "supportAutoSize": false
+  },
+  "translatedLocales": [
+    "en",
+    "ru",
+    "uz"
+  ],
+  "defaultSize": {
+    "width": 1920,
+    "height": 920
+  },
+  "supports": {
+    "map": true
+  },
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "hasSettingPage": true,
+  "useDataSources": true
+}

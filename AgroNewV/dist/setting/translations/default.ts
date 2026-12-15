@@ -1,0 +1,21 @@
+export default {
+  dataSources: 'Data sources',
+  dataSourcesHint: 'Every service of the dashboard is chosen here — only the region / district boundaries and the index pictures API are built in. * = required.',
+  src_fields: 'Fields (table)',
+  src_fieldsMap: 'Fields on the map (map service)',
+  src_fieldsMapRegional: 'Fields on the map by region (map service) —',
+  src_idxRegions: 'Indices by region',
+  src_idxDistricts: 'Indices by district',
+  src_idxInn: 'Indices by farm (INN)',
+  src_idxPolygons: 'Indices by field',
+  src_vhSummary: 'Vegetation summary',
+  src_unusedLand: 'Unused land (map service)',
+  src_reserveLand: 'Reserve land (map service)',
+  src_cropPlan: 'Crop Agro plan (agri_crop) — Excel report',
+  access: 'Access',
+  accessHint: 'Who sees which data (Portal groups / users). Full access: everything. Rules by attribute, e.g. "region_id" = 1706 — every request of the dashboard gets the condition (each layer uses the first of the attribute aliases it has). A user\'s own rules win over his groups\' full access. Nothing set = open to everyone; set but the user is in no group / rule = no data.',
+  accessButton: 'Set up access',
+  display: 'Display',
+  decimalPlaces: 'Decimal places',
+  basemap: 'Map basemap'
+}
