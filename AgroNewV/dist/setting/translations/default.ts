@@ -1,8 +1,12 @@
 export default {
   dataSources: 'Data sources',
-  dataSourcesHint: 'Every service of the dashboard is chosen here — only the region / district boundaries and the index pictures API are built in. * = required.',
+  dataSourcesHint: 'Every service of the dashboard is chosen here — only the region / district boundaries and the index pictures API are built in.',
   src_fields: 'Fields (table)',
   src_fieldsMapRegional: 'Fields on the map by region (map service) —',
+  fieldMapsHint: 'One service per row; the regions (SOATO codes) and the year are read from its name, e.g. agro_regions_2025_year_1706_1718_1712.',
+  addFieldMap: 'Add a field map',
+  removeFieldMap: 'Remove',
+  src_fieldsMapVh: 'Fields on the map with vegetation status (map service) — for the Vegetativ holat filter',
   src_idxRegions: 'Indices by region',
   src_idxDistricts: 'Indices by district',
   src_idxInn: 'Indices by farm (INN)',
