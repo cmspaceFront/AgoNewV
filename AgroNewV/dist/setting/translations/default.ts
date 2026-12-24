@@ -15,7 +15,7 @@ export default {
   src_unusedLand: 'Unused land (map service)',
   src_reserveLand: 'Reserve land (map service)',
   src_cropPlan: 'Crop Agro plan (agri_crop) — Excel report',
-  src_farmersInfo: 'Farmer contours (agro_farmers_info) — «Farmers» page',
+  src_farmersInfo: 'Farmer contours (agro_farmers) — «Farmers» page',
   access: 'Access',
   accessHint: 'Who sees which data (Portal groups / users). Full access: everything. Rules by attribute, e.g. "region_id" = 1706 — every request of the dashboard gets the condition (each layer uses the first of the attribute aliases it has). A user\'s own rules win over his groups\' full access. Nothing set = open to everyone; set but the user is in no group / rule = no data.',
   accessButton: 'Set up access',
